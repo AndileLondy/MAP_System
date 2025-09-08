@@ -10,15 +10,16 @@ import { PublicLearningPage } from './components/public/PublicLearningPage';
 
 function App() {
   const { isAuthenticated, user } = useAuth();
-  
+
   // Check if user wants to access public learning content
   const isPublicLearningRoute = window.location.pathname === '/public-learning' || 
                                 window.location.hash === '#public-learning';
-  
+
   if (isPublicLearningRoute && !isAuthenticated) {
     return <PublicLearningPage />;
   }
 
+  // Always show login form if not authenticated
   if (!isAuthenticated) {
     return (
       <>

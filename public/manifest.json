@@ -2,13 +2,13 @@
   "name": "LearnHub - Offline Learning Platform",
   "short_name": "LearnHub",
   "description": "An offline-first learning platform that syncs when online",
-  "start_url": "/",
+  "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "/vite.svg",
+      "src": "vite.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }
